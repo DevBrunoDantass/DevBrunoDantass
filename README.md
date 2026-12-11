@@ -39,11 +39,13 @@ Estou em transição de carreira para a área de Tecnologia da Informação, uni
 ---
 
 ### 🚀 Projetos em destaque
-
-#### 🔐 [SecurePass](https://github.com/DevBrunoDantass/LINK-DO-REPOSITORIO-SECUREPASS)
+  
+#### 🔐 [SecurePass---Gerador-de-senhas](https://github.com/DevBrunoDantass/SecurePass---Gerador-de-senhas)
 Gerador seguro de senhas desenvolvido em Python com interface gráfica (Tkinter), avaliação de força em tempo real e configurações personalizadas de caracteres.
 - **Tecnologias:** `Python` • `Tkinter` • `Secrets` • `Regex`
-- ➡️ **[Acessar repositório do projeto](https://github.com/DevBrunoDantass/LINK-DO-REPOSITORIO-SECUREPASS)**
+
+#### IA local - https://github.com/DevBrunoDantass/Cortana-local
+Assistente pessoal IA com interface desktop futurista em Python + CustomTkinter, conectado a modelos locais via Ollama.
 
 ---
 
